@@ -1,0 +1,109 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 2094 >>
+stream
+BT
+/F2 18 Tf
+1 0 0 1 50 760 Tm
+(Soumya - Frontend Web Developer) Tj
+/F1 10 Tf
+1 0 0 1 50 735 Tm
+(Email: soumya.dev@example.com | Location: India | GitHub: github.com/soumya-dev) Tj
+/F2 13 Tf
+1 0 0 1 50 703 Tm
+(SUMMARY) Tj
+/F1 10 Tf
+1 0 0 1 50 683 Tm
+(Frontend developer focused on building clean, accessible, and responsive web) Tj
+/F1 10 Tf
+1 0 0 1 50 666 Tm
+(interfaces using semantic HTML5, modern CSS3, and vanilla JavaScript.) Tj
+/F2 13 Tf
+1 0 0 1 50 634 Tm
+(SKILLS) Tj
+/F1 10 Tf
+1 0 0 1 50 614 Tm
+(- Languages & Core: HTML5, CSS3, JavaScript \(ES6+\), SQL \(Basics\)) Tj
+/F1 10 Tf
+1 0 0 1 50 597 Tm
+(- Layout & UI: Flexbox, CSS Grid, Responsive Design, Accessibility) Tj
+/F1 10 Tf
+1 0 0 1 50 580 Tm
+(- Tools & Workflow: Git, GitHub, VS Code, Chrome DevTools) Tj
+/F2 13 Tf
+1 0 0 1 50 548 Tm
+(EXPERIENCE) Tj
+/F2 10 Tf
+1 0 0 1 50 528 Tm
+(Web Development Intern | CodSoft \(2025 - Present\)) Tj
+/F1 10 Tf
+1 0 0 1 50 511 Tm
+(- Built responsive landing pages, portfolio sites, and interactive web tools.) Tj
+/F1 10 Tf
+1 0 0 1 50 494 Tm
+(- Implemented client-side form validation and mobile-first navigation menus.) Tj
+/F2 13 Tf
+1 0 0 1 50 462 Tm
+(PROJECTS) Tj
+/F2 10 Tf
+1 0 0 1 50 442 Tm
+(1. TaskFlow - To-Do & Task Manager \(HTML, CSS, JavaScript\)) Tj
+/F1 10 Tf
+1 0 0 1 50 425 Tm
+(   LocalStorage-backed task tracker with filtering and completion states.) Tj
+/F2 10 Tf
+1 0 0 1 50 408 Tm
+(2. SkyCast - Weather Dashboard \(HTML, CSS, JavaScript\)) Tj
+/F1 10 Tf
+1 0 0 1 50 391 Tm
+(   Clean weather lookup interface with forecast cards and responsive layout.) Tj
+/F2 10 Tf
+1 0 0 1 50 374 Tm
+(3. SimpleBlog - Responsive Editorial Layout \(HTML, CSS\)) Tj
+/F1 10 Tf
+1 0 0 1 50 357 Tm
+(   Multi-column responsive article layout built with CSS Grid and Flexbox.) Tj
+/F2 10 Tf
+1 0 0 1 50 340 Tm
+(4. PennyWise - Expense Tracker \(HTML, CSS, JavaScript\)) Tj
+/F1 10 Tf
+1 0 0 1 50 323 Tm
+(   Tracks income and expenses with live balance calculation and validation.) Tj
+/F2 13 Tf
+1 0 0 1 50 291 Tm
+(EDUCATION) Tj
+/F1 10 Tf
+1 0 0 1 50 271 Tm
+(B.Tech in Computer Science & Engineering \(2022 - 2026\)) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000251 00000 n 
+0000002397 00000 n 
+0000002467 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+2542
+%%EOF

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" width="600" height="360" role="img" aria-label="Weather Forecast App preview">
+  <rect width="600" height="360" fill="#f0f9ff"/>
+  <rect x="60" y="40" width="480" height="280" rx="14" fill="#ffffff" stroke="#bae6fd" stroke-width="2"/>
+  <rect x="92" y="70" width="290" height="32" rx="6" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <rect x="394" y="70" width="114" height="32" rx="6" fill="#0284c7"/>
+  <circle cx="165" cy="185" r="38" fill="#facc15"/>
+  <ellipse cx="195" cy="202" rx="44" ry="24" fill="#e0f2fe"/>
+  <rect x="275" y="155" width="140" height="28" rx="6" fill="#0f172a"/>
+  <rect x="275" y="195" width="180" height="14" rx="6" fill="#64748b"/>
+  <rect x="92" y="252" width="128" height="44" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <rect x="236" y="252" width="128" height="44" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+  <rect x="380" y="252" width="128" height="44" rx="8" fill="#f8fafc" stroke="#e2e8f0"/>
+</svg>
